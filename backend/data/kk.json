@@ -1,0 +1,22 @@
+[
+  {
+    "id": "1",
+    "nomor_kk": "3275010101010020",
+    "kepala_keluarga": "Dervin",
+    "alamat": "Jl. Merpati No.1",
+    "rt": "001",
+    "rw": "002",
+    "anggota": [
+      {
+        "nama": "Budi Santoso",
+        "nik": "3275010101010001",
+        "hubungan": "Kepala Keluarga"
+      },
+      {
+        "nama": "Siti Aminah",
+        "nik": "3275010101010002",
+        "hubungan": "Istri"
+      }
+    ]
+  }
+]
